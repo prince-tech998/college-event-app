@@ -1,0 +1,7 @@
+{
+  "name": "college-event-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
