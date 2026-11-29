@@ -1,0 +1,40 @@
+
+<div class="app-layout">
+  <header class="top-header">
+    <div class="brand">
+      <div class="brand-icon">🎓</div>
+      <div>
+        <h2>CampusConnect</h2>
+        <p>College Event Management</p>
+      </div>
+    </div>
+    <div class="header-profile">👤</div>
+  </header>
+
+  <main class="page-content">
+    <router-outlet></router-outlet>
+  </main>
+
+  <nav class="bottom-tabs">
+    <a routerLink="/tabs/home" routerLinkActive="active"
+       [routerLinkActiveOptions]="{exact:true}">
+      <span>⌂</span>
+      <small>Home</small>
+    </a>
+
+    <a routerLink="/tabs/events" routerLinkActive="active">
+      <span>▦</span>
+      <small>Events</small>
+    </a>
+
+    <a routerLink="/tabs/registrations" routerLinkActive="active">
+      <span>▤</span>
+      <small>My Events</small>
+    </a>
+
+    <a routerLink="/tabs/settings" routerLinkActive="active">
+      <span>⚙</span>
+      <small>Settings</small>
+    </a>
+  </nav>
+</div>

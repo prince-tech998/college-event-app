@@ -1,0 +1,135 @@
+
+.page-title h1 {
+  color: #292852;
+  margin: 5px 0;
+}
+
+.page-title p:last-child {
+  color: #888;
+}
+
+.eyebrow {
+  color: #6559e8;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.summary {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: linear-gradient(120deg, #5146e5, #8278f5);
+  color: white;
+  padding: 22px;
+  border-radius: 15px;
+  margin: 25px 0;
+}
+
+.summary span {
+  font-size: 38px;
+}
+
+.summary h2 {
+  margin: 0;
+  font-size: 27px;
+}
+
+.summary p {
+  margin: 3px 0 0;
+  font-size: 13px;
+}
+
+.registration-list {
+  display: grid;
+  gap: 15px;
+}
+
+.registration-card {
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  box-shadow: 0 3px 15px #00000008;
+}
+
+.event-icon {
+  background: #eeedff;
+  padding: 16px;
+  border-radius: 12px;
+  font-size: 26px;
+}
+
+.event-details {
+  flex: 1;
+}
+
+.event-details h3 {
+  margin: 0 0 8px;
+  color: #292852;
+}
+
+.event-details p {
+  color: #888;
+  font-size: 12px;
+  margin: 5px 0;
+}
+
+.status {
+  display: inline-block;
+  margin-top: 7px;
+  color: #16834a;
+  background: #e5f8ed;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+.registration-card button {
+  border: none;
+  background: #fff0f0;
+  color: #d64545;
+  padding: 9px 13px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.empty-state {
+  text-align: center;
+  background: white;
+  padding: 45px 15px;
+  border-radius: 15px;
+}
+
+.empty-state div {
+  font-size: 45px;
+}
+
+.empty-state h2 {
+  color: #292852;
+}
+
+.empty-state p {
+  color: #888;
+}
+
+.empty-state a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #5146e5;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+@media (max-width: 550px) {
+  .registration-card {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .event-details {
+    min-width: 150px;
+  }
+}

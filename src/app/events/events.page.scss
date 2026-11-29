@@ -1,0 +1,175 @@
+
+.page-title h1 {
+  color: #292852;
+  margin: 5px 0;
+  font-size: 30px;
+}
+
+.page-title > p:last-child {
+  color: #888;
+}
+
+.eyebrow {
+  color: #6559e8;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.filters {
+  display: flex;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.filters input,
+.filters select,
+.modal input {
+  padding: 13px;
+  border: 1px solid #e1e2ed;
+  border-radius: 9px;
+  background: white;
+  font-size: 14px;
+}
+
+.filters input {
+  flex: 1;
+  min-width: 0;
+}
+
+.filters select {
+  min-width: 170px;
+}
+
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.event-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 3px 15px #00000009;
+}
+
+.event-banner {
+  background: linear-gradient(120deg, #e5e7ff, #f5eaff);
+  min-height: 100px;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #5146c9;
+}
+
+.event-banner strong {
+  font-size: 38px;
+}
+
+.event-info {
+  padding: 20px;
+}
+
+.event-info h2 {
+  color: #292852;
+  font-size: 19px;
+}
+
+.event-info p {
+  color: #777;
+  font-size: 13px;
+}
+
+.event-info .description {
+  line-height: 1.5;
+}
+
+.event-info button,
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #5146e5;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 50px 10px;
+  color: #888;
+}
+
+.empty-state span {
+  font-size: 40px;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: #15152b99;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  z-index: 200;
+}
+
+.modal {
+  position: relative;
+  background: white;
+  width: 100%;
+  max-width: 420px;
+  padding: 28px;
+  border-radius: 17px;
+}
+
+.modal h2 {
+  color: #292852;
+}
+
+.modal label {
+  display: block;
+  margin: 15px 0 7px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.modal input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  border: none;
+  background: #f0efff;
+  padding: 8px 11px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.submit-btn {
+  margin-top: 20px;
+}
+
+.message {
+  color: #5146e5;
+  font-size: 13px;
+}
+
+@media (max-width: 550px) {
+  .filters {
+    flex-direction: column;
+  }
+
+  .filters select {
+    width: 100%;
+  }
+}

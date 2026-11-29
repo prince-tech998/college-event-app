@@ -1,0 +1,78 @@
+
+<div class="page-title">
+  <p class="eyebrow">CAMPUS ACTIVITIES</p>
+  <h1>Explore Events</h1>
+  <p>Find events, discover your interests and register today.</p>
+</div>
+
+<div class="filters">
+  <input
+    type="text"
+    placeholder="🔍 Search events..."
+    [(ngModel)]="searchText">
+
+  <select [(ngModel)]="selectedCategory">
+    <option value="All">All Categories</option>
+    <option value="Technical">Technical</option>
+    <option value="Cultural">Cultural</option>
+    <option value="Sports">Sports</option>
+  </select>
+</div>
+
+<div class="event-grid">
+  <div class="event-card" *ngFor="let event of filteredEvents">
+    <div class="event-banner">
+      <span>{{ event.category }}</span>
+      <strong>
+        {{ event.category === 'Technical' ? '💻' :
+           event.category === 'Cultural' ? '🎭' : '🏏' }}
+      </strong>
+    </div>
+
+    <div class="event-info">
+      <h2>{{ event.name }}</h2>
+      <p>📅 {{ event.date }}</p>
+      <p>⏰ {{ event.time }}</p>
+      <p>📍 {{ event.location }}</p>
+      <p class="description">{{ event.description }}</p>
+
+      <button (click)="openRegistration(event)">
+        Register Now →
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="empty-state" *ngIf="filteredEvents.length === 0">
+  <span>🔎</span>
+  <h3>No events found</h3>
+  <p>Try another search or category.</p>
+</div>
+
+<div class="modal-backdrop" *ngIf="showForm" (click)="closeForm()">
+  <div class="modal" (click)="$event.stopPropagation()">
+    <button class="close-btn" (click)="closeForm()">✕</button>
+
+    <p class="eyebrow">EVENT REGISTRATION</p>
+    <h2>{{ selectedEvent?.name }}</h2>
+    <p>Fill in your details to register.</p>
+
+    <label>Student Name</label>
+    <input
+      type="text"
+      placeholder="Enter your name"
+      [(ngModel)]="studentName">
+
+    <label>Roll Number</label>
+    <input
+      type="text"
+      placeholder="Enter your roll number"
+      [(ngModel)]="rollNumber">
+
+    <button class="submit-btn" (click)="register()">
+      Submit Registration
+    </button>
+
+    <p class="message">{{ message }}</p>
+  </div>
+</div>

@@ -1,37 +1,54 @@
-/*
- * App Global CSS
- * ----------------------------------------------------------------------------
- * Put style rules here that you want to apply globally. These styles are for
- * the entire app and not just one component. Additionally, this file can be
- * used as an entry point to import other CSS/Sass files to be included in the
- * output CSS.
- * For more information on global stylesheets, visit the documentation:
- * https://ionicframework.com/docs/layout/global-stylesheets
- */
 
-/* Core CSS required for Ionic components to work properly */
-@import "@ionic/angular/css/core.css";
+ion-content {
+  --background: #f5f7fb;
+}
 
-/* Basic CSS for apps built with Ionic */
-@import "@ionic/angular/css/normalize.css";
-@import "@ionic/angular/css/structure.css";
-@import "@ionic/angular/css/typography.css";
-@import "@ionic/angular/css/display.css";
+ion-card {
+  border-radius: 16px;
+  margin: 12px 0;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
 
-/* Optional CSS utils that can be commented out */
-@import "@ionic/angular/css/padding.css";
-@import "@ionic/angular/css/float-elements.css";
-@import "@ionic/angular/css/text-alignment.css";
-@import "@ionic/angular/css/text-transformation.css";
-@import "@ionic/angular/css/flex-utils.css";
+ion-card-title {
+  font-weight: 700;
+  color: #1e293b;
+}
 
-/**
- * Ionic Dark Mode
- * -----------------------------------------------------
- * For more info, please see:
- * https://ionicframework.com/docs/theming/dark-mode
- */
+ion-button {
+  --border-radius: 10px;
+  font-weight: 600;
+}
 
-/* @import "@ionic/angular/css/palettes/dark.always.css"; */
-/* @import "@ionic/angular/css/palettes/dark.class.css"; */
-@import '@ionic/angular/css/palettes/dark.system.css';
+ion-searchbar {
+  --border-radius: 12px;
+  --background: white;
+}
+
+.welcome-box {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: white;
+  padding: 22px;
+  border-radius: 18px;
+  margin-bottom: 18px;
+}
+
+.welcome-box h1 {
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.registration-card {
+  border: 2px solid #2563eb;
+  margin-top: 22px;
+}
+
+ion-tab-bar {
+  --background: white;
+  --border: 1px solid #e5e7eb;
+  height: 65px;
+}
+
+ion-tab-button {
+  --color: #94a3b8;
+  --color-selected: #2563eb;
+}

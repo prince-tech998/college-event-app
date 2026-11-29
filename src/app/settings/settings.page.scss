@@ -1,0 +1,130 @@
+
+.page-title h1 {
+  color: #292852;
+  margin: 5px 0;
+}
+
+.page-title p:last-child {
+  color: #888;
+}
+
+.eyebrow {
+  color: #6559e8;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.settings-card {
+  background: white;
+  padding: 24px;
+  border-radius: 15px;
+  margin: 22px 0;
+  box-shadow: 0 3px 15px #00000008;
+}
+
+.profile-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  background: #eeedff;
+  border-radius: 50%;
+  padding: 15px;
+  font-size: 28px;
+}
+
+.profile-heading h2 {
+  margin: 0;
+  color: #292852;
+}
+
+.profile-heading p,
+.subtext {
+  color: #888;
+  font-size: 13px;
+}
+
+.settings-card label {
+  display: block;
+  margin: 15px 0 7px;
+  font-weight: bold;
+  font-size: 13px;
+  color: #444;
+}
+
+.settings-card input:not([type="checkbox"]) {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #e1e2ed;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.settings-card h2 {
+  color: #292852;
+}
+
+.toggle-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid #eee;
+  gap: 15px;
+}
+
+.toggle-row:last-child {
+  border-bottom: none;
+}
+
+.toggle-row strong {
+  color: #333;
+  font-size: 14px;
+}
+
+.toggle-row p {
+  color: #888;
+  font-size: 12px;
+  margin: 5px 0 0;
+}
+
+.toggle-row input {
+  width: 19px;
+  height: 19px;
+  accent-color: #5146e5;
+  cursor: pointer;
+}
+
+.save-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  background: #5146e5;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.success-message {
+  color: #16834a;
+  text-align: center;
+  font-weight: bold;
+}
+
+.about {
+  text-align: center;
+  color: #999;
+  padding: 15px;
+  font-size: 13px;
+}
+
+.about h3 {
+  color: #555;
+}

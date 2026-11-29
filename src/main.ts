@@ -1,20 +1,15 @@
+
 import { bootstrapApplication } from '@angular/platform-browser';
-import {
-  RouteReuseStrategy,
-  provideRouter,
-  withComponentInputBinding,
-  withPreloading,
-  PreloadAllModules,
-} from '@angular/router';
-import { IonicRouteStrategy, provideIonicAngular } from '@ionic/angular';
+import { importProvidersFrom } from '@angular/core';
+import { provideRouter } from '@angular/router';
+import { IonicModule } from '@ionic/angular/lazy';
 
 import { AppComponent } from './app/app.component';
 import { routes } from './app/app.routes';
 
 bootstrapApplication(AppComponent, {
   providers: [
-    { provide: RouteReuseStrategy, useClass: IonicRouteStrategy },
-    provideIonicAngular(),
-    provideRouter(routes, withPreloading(PreloadAllModules), withComponentInputBinding()),
-  ],
-});
+    importProvidersFrom(IonicModule.forRoot()),
+    provideRouter(routes)
+  ]
+}).catch(err => console.error(err));

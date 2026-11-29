@@ -1,21 +1,53 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title> Blank </ion-title>
-  </ion-toolbar>
-</ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
-
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>
-      Start with Ionic
-      <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a>
+<section class="welcome">
+  <div>
+    <p class="eyebrow">WELCOME TO CAMPUSCONNECT</p>
+    <h1>Discover. Participate. <span>Celebrate.</span></h1>
+    <p class="welcome-text">
+      Explore exciting college events and make your campus life memorable.
     </p>
+    <a routerLink="/tabs/events" class="explore-btn">Explore Events →</a>
   </div>
-</ion-content>
+  <div class="welcome-emoji">🎓</div>
+</section>
+
+<div class="stats">
+  <div class="stat-card">
+    <span>📅</span>
+    <h2>{{ eventService.events.length }}</h2>
+    <p>Total Events</p>
+  </div>
+  <div class="stat-card">
+    <span>📝</span>
+    <h2>{{ eventService.getRegistrations().length }}</h2>
+    <p>Registrations</p>
+  </div>
+  <div class="stat-card">
+    <span>🏆</span>
+    <h2>3</h2>
+    <p>Categories</p>
+  </div>
+</div>
+
+<div class="section-heading">
+  <div>
+    <p class="eyebrow">DON'T MISS OUT</p>
+    <h2>Featured Events</h2>
+  </div>
+  <a routerLink="/tabs/events">View All →</a>
+</div>
+
+<div class="event-grid">
+  <div class="event-card" *ngFor="let event of featuredEvents">
+    <div class="event-banner">
+      <span>{{ event.category }}</span>
+      <strong>🎉</strong>
+    </div>
+    <div class="event-info">
+      <h3>{{ event.name }}</h3>
+      <p>📅 {{ event.date }}</p>
+      <p>📍 {{ event.location }}</p>
+      <a routerLink="/tabs/events">View Details →</a>
+    </div>
+  </div>
+</div>

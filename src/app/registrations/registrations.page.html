@@ -1,0 +1,37 @@
+
+<div class="page-title">
+  <p class="eyebrow">YOUR CAMPUS JOURNEY</p>
+  <h1>My Registrations</h1>
+  <p>Manage the events you have joined.</p>
+</div>
+
+<div class="summary">
+  <span>📝</span>
+  <div>
+    <h2>{{ registrations.length }}</h2>
+    <p>Total Registered Events</p>
+  </div>
+</div>
+
+<div class="registration-list" *ngIf="registrations.length > 0">
+  <div class="registration-card" *ngFor="let item of registrations">
+    <div class="event-icon">🎉</div>
+
+    <div class="event-details">
+      <h3>{{ item.event.name }}</h3>
+      <p>{{ item.name }} · {{ item.rollNumber }}</p>
+      <p>📅 {{ item.event.date }}</p>
+      <p>📍 {{ item.event.location }}</p>
+      <span class="status">Registered</span>
+    </div>
+
+    <button (click)="cancel(item)">Cancel</button>
+  </div>
+</div>
+
+<div class="empty-state" *ngIf="registrations.length === 0">
+  <div>📋</div>
+  <h2>No Registrations Yet</h2>
+  <p>You have not registered for any event.</p>
+  <a href="/tabs/events">Explore Events →</a>
+</div>

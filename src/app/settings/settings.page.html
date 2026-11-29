@@ -1,0 +1,66 @@
+
+<div class="page-title">
+  <p class="eyebrow">PERSONALIZE YOUR EXPERIENCE</p>
+  <h1>Settings</h1>
+  <p>Manage your profile and preferences.</p>
+</div>
+
+<div class="settings-card">
+  <div class="profile-heading">
+    <div class="avatar">👤</div>
+    <div>
+      <h2>My Profile</h2>
+      <p>Update your student information.</p>
+    </div>
+  </div>
+
+  <label>Full Name</label>
+  <input type="text" [(ngModel)]="studentName">
+
+  <label>Email Address</label>
+  <input type="email" [(ngModel)]="email">
+
+  <label>Roll Number</label>
+  <input type="text" [(ngModel)]="rollNumber">
+</div>
+
+<div class="settings-card">
+  <h2>🔔 Notification Preferences</h2>
+  <p class="subtext">Choose which notifications you want to receive.</p>
+
+  <div class="toggle-row">
+    <div>
+      <strong>Event Notifications</strong>
+      <p>Get updates about new events.</p>
+    </div>
+    <input type="checkbox" [(ngModel)]="eventNotifications">
+  </div>
+
+  <div class="toggle-row">
+    <div>
+      <strong>Event Reminders</strong>
+      <p>Get reminders before an event.</p>
+    </div>
+    <input type="checkbox" [(ngModel)]="reminderNotifications">
+  </div>
+
+  <div class="toggle-row">
+    <div>
+      <strong>Email Notifications</strong>
+      <p>Receive updates through email.</p>
+    </div>
+    <input type="checkbox" [(ngModel)]="emailNotifications">
+  </div>
+</div>
+
+<button class="save-btn" (click)="saveSettings()">Save Settings</button>
+
+<p class="success-message" *ngIf="saved">
+  ✓ Settings saved successfully!
+</p>
+
+<div class="about">
+  <h3>About CampusConnect</h3>
+  <p>College Event Management App</p>
+  <p>Version 1.0.0</p>
+</div>
